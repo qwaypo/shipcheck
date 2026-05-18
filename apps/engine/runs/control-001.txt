@@ -1,0 +1,50 @@
+
+================================================================================
+SHIPCHECK SPIKE REPORT — https://github.com/shadcn-ui/ui
+================================================================================
+Repo          : shadcn-ui/ui
+Branch        : main
+Files selected: 30
+Files fetched : 30
+Findings      : 0
+Score         : No production score. Calibration only.
+================================================================================
+
+Selected priority files:
+  170  fetched     apps/v4/app/api/search/route.ts
+  120  fetched     packages/shadcn/test/fixtures/frameworks/next-pages-src/src/pages/api/hello.ts
+  120  fetched     packages/shadcn/test/fixtures/frameworks/next-pages/pages/api/hello.ts
+  105  fetched     apps/v4/next.config.mjs
+  105  fetched     templates/next-app/next.config.mjs
+  105  fetched     templates/next-monorepo/apps/web/next.config.mjs
+  100  fetched     package.json
+   85  fetched     templates/react-router-app/app/routes/home.tsx
+   85  fetched     templates/react-router-monorepo/apps/web/app/routes/home.tsx
+   85  fetched     templates/start-app/src/routes/__root.tsx
+   85  fetched     templates/start-app/src/routes/index.tsx
+   85  fetched     templates/start-monorepo/apps/web/src/routes/__root.tsx
+   85  fetched     templates/start-monorepo/apps/web/src/routes/index.tsx
+   55  fetched     packages/shadcn/test/fixtures/frameworks/next-app-custom-alias/next.config.ts
+   55  fetched     packages/shadcn/test/fixtures/frameworks/next-app-imports/next.config.js
+   55  fetched     packages/shadcn/test/fixtures/frameworks/next-app-src/next.config.js
+   55  fetched     packages/shadcn/test/fixtures/frameworks/next-app/next.config.ts
+   55  fetched     packages/shadcn/test/fixtures/frameworks/next-pages-src/next.config.js
+   55  fetched     packages/shadcn/test/fixtures/frameworks/next-pages/next.config.js
+   55  fetched     packages/shadcn/test/fixtures/frameworks/t3-app/next.config.js
+   55  fetched     packages/shadcn/test/fixtures/frameworks/t3-pages/next.config.mjs
+   55  fetched     packages/shadcn/test/fixtures/next-app-js/next.config.js
+   55  fetched     packages/shadcn/test/fixtures/next-src/next.config.js
+   55  fetched     packages/shadcn/test/fixtures/next/next.config.js
+   55  fetched     packages/tests/fixtures/next-app-imports/next.config.ts
+   55  fetched     packages/tests/fixtures/next-app-init/next.config.ts
+   55  fetched     packages/tests/fixtures/next-app/next.config.ts
+   35  fetched     packages/shadcn/test/fixtures/frameworks/remix-indie-stack/app/routes/_index.tsx
+   35  fetched     packages/shadcn/test/fixtures/frameworks/remix-indie-stack/app/routes/healthcheck.tsx
+   35  fetched     packages/shadcn/test/fixtures/frameworks/remix-indie-stack/app/routes/join.tsx
+
+No findings from spike checks.
+Shipcheck V0 only checks a small set of launch-readiness signals.
+This does not mean the app is production-ready.
+
+================================================================================
+

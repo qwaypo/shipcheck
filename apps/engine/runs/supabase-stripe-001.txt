@@ -1,0 +1,50 @@
+
+================================================================================
+SHIPCHECK SPIKE REPORT — https://github.com/vercel/nextjs-subscription-payments
+================================================================================
+Repo          : vercel/nextjs-subscription-payments
+Branch        : main
+Files selected: 30
+Files fetched : 30
+Findings      : 0
+Score         : No production score. Calibration only.
+================================================================================
+
+Selected priority files:
+  220  fetched     utils/supabase/middleware.ts
+  205  fetched     supabase/migrations/20230530034630_init.sql
+  190  fetched     app/api/webhooks/route.ts
+  120  fetched     .env.example
+  120  fetched     middleware.ts
+  110  fetched     supabase/config.toml
+  110  fetched     supabase/seed.sql
+  110  fetched     utils/supabase/admin.ts
+  110  fetched     utils/supabase/client.ts
+  110  fetched     utils/supabase/queries.ts
+  110  fetched     utils/supabase/server.ts
+  100  fetched     package.json
+  100  fetched     supabase/.gitignore
+   30  fetched     app/auth/callback/route.ts
+   30  fetched     app/auth/reset_password/route.ts
+   30  fetched     components/ui/AuthForms/EmailSignIn.tsx
+   30  fetched     components/ui/AuthForms/ForgotPassword.tsx
+   30  fetched     components/ui/AuthForms/OauthSignIn.tsx
+   30  fetched     components/ui/AuthForms/PasswordSignIn.tsx
+   30  fetched     components/ui/AuthForms/Separator.tsx
+   30  fetched     components/ui/AuthForms/Signup.tsx
+   30  fetched     components/ui/AuthForms/UpdatePassword.tsx
+   30  fetched     next-env.d.ts
+   30  fetched     utils/auth-helpers/client.ts
+   30  fetched     utils/auth-helpers/server.ts
+   30  fetched     utils/auth-helpers/settings.ts
+   30  fetched     utils/stripe/client.ts
+   30  fetched     utils/stripe/config.ts
+   30  fetched     utils/stripe/server.ts
+   20  fetched     .env.local.example
+
+No findings from spike checks.
+Shipcheck V0 only checks a small set of launch-readiness signals.
+This does not mean the app is production-ready.
+
+================================================================================
+

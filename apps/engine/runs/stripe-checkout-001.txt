@@ -1,0 +1,50 @@
+
+================================================================================
+SHIPCHECK SPIKE REPORT — https://github.com/stripe-samples/checkout-one-time-payments
+================================================================================
+Repo          : stripe-samples/checkout-one-time-payments
+Branch        : main
+Files selected: 30
+Files fetched : 30
+Findings      : 0
+Score         : No production score. Calibration only.
+================================================================================
+
+Selected priority files:
+  190  fetched     server/nextjs/app/api/checkout-session/route.ts
+  190  fetched     server/nextjs/app/api/create-checkout-session/route.ts
+  190  fetched     server/nextjs/app/api/webhook/route.ts
+  180  fetched     server/nextjs/next.config.ts
+  170  fetched     server/nextjs/app/api/config/route.ts
+  120  fetched     .env.example
+  105  fetched     server/nextjs/lib/stripe.ts
+   95  fetched     server/dotnet/Configuration/StripeOptions.cs
+   95  fetched     server/java/src/main/java/com/stripe/sample/Server.java
+   95  fetched     server/nextjs/.env.local.example
+   85  fetched     server/nextjs/app/canceled/page.tsx
+   85  fetched     server/nextjs/app/layout.tsx
+   85  fetched     server/nextjs/app/page.tsx
+   85  fetched     server/nextjs/app/success/page.tsx
+   85  fetched     server/nextjs/postcss.config.mjs
+   85  fetched     server/nextjs/tailwind.config.ts
+   85  fetched     server/node/server.js
+   85  fetched     server/python/server.py
+   75  fetched     server/dotnet/Models/ConfigResponse.cs
+   75  fetched     server/dotnet/Program.cs
+   75  fetched     server/dotnet/Properties/launchSettings.json
+   75  fetched     server/dotnet/appsettings.Development.json
+   75  fetched     server/dotnet/appsettings.json
+   75  fetched     server/dotnet/server.csproj
+   75  fetched     server/go/go.mod
+   75  fetched     server/go/go.sum
+   75  fetched     server/go/server.go
+   75  fetched     server/java/pom.xml
+   75  fetched     server/nextjs/.gitignore
+   75  fetched     server/nextjs/.node-version
+
+No findings from spike checks.
+Shipcheck V0 only checks a small set of launch-readiness signals.
+This does not mean the app is production-ready.
+
+================================================================================
+

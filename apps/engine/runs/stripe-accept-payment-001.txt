@@ -1,0 +1,50 @@
+
+================================================================================
+SHIPCHECK SPIKE REPORT — https://github.com/stripe-samples/accept-a-payment
+================================================================================
+Repo          : stripe-samples/accept-a-payment
+Branch        : main
+Files selected: 30
+Files fetched : 30
+Findings      : 0
+Score         : No production score. Calibration only.
+================================================================================
+
+Selected priority files:
+  210  fetched     custom-payment-flow/server/nextjs/app/api/webhook/route.ts
+  210  fetched     payment-element/server/nextjs/app/api/webhook/route.ts
+  210  fetched     prebuilt-checkout-page/server/nextjs/app/api/webhook/route.ts
+  200  fetched     custom-payment-flow/server/nextjs/next.config.ts
+  200  fetched     payment-element/server/nextjs/next.config.ts
+  200  fetched     prebuilt-checkout-page/server/nextjs/next.config.ts
+  190  fetched     custom-payment-flow/server/nextjs/app/api/config/route.ts
+  190  fetched     custom-payment-flow/server/nextjs/app/api/create-payment-intent/route.ts
+  190  fetched     custom-payment-flow/server/nextjs/app/api/payment/next/route.ts
+  190  fetched     payment-element/server/nextjs/app/api/config/route.ts
+  190  fetched     payment-element/server/nextjs/app/api/create-payment-intent/route.ts
+  190  fetched     prebuilt-checkout-page/server/nextjs/app/api/checkout-session/route.ts
+  190  fetched     prebuilt-checkout-page/server/nextjs/app/api/create-checkout-session/route.ts
+  125  fetched     custom-payment-flow/server/nextjs/lib/stripe.ts
+  125  fetched     payment-element/server/nextjs/components/CheckoutForm.tsx
+  125  fetched     payment-element/server/nextjs/components/StripeProvider.tsx
+  125  fetched     payment-element/server/nextjs/lib/stripe.ts
+  125  fetched     prebuilt-checkout-page/server/nextjs/lib/stripe.ts
+  120  fetched     .env.example
+  115  fetched     custom-payment-flow/server/dotnet/Configuration/StripeOptions.cs
+  115  fetched     custom-payment-flow/server/java/src/main/java/com/stripe/sample/Server.java
+  115  fetched     custom-payment-flow/server/nextjs/.env.local.example
+  115  fetched     elements-with-checkout-sessions/server/java/src/main/java/com/stripe/sample/Server.java
+  115  fetched     payment-element/server/dotnet/Configuration/StripeOptions.cs
+  115  fetched     payment-element/server/java/src/main/java/com/stripe/sample/Server.java
+  115  fetched     payment-element/server/nextjs/.env.local.example
+  115  fetched     prebuilt-checkout-page/server/dotnet/Configuration/StripeOptions.cs
+  115  fetched     prebuilt-checkout-page/server/java/src/main/java/com/stripe/sample/Server.java
+  115  fetched     prebuilt-checkout-page/server/nextjs/.env.local.example
+  105  fetched     custom-payment-flow/server/nextjs/app/card/CardForm.tsx
+
+No findings from spike checks.
+Shipcheck V0 only checks a small set of launch-readiness signals.
+This does not mean the app is production-ready.
+
+================================================================================
+
